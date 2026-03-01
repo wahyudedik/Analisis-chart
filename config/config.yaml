@@ -1,0 +1,38 @@
+trading:
+  symbol: "VKTR"
+  timeframe: "1D"
+  risk_reward_ratio: 2.0
+  stop_loss_pct: 0.02
+  take_profit_pct: 0.04
+  initial_capital: 10000000
+  position_size_pct: 0.1
+
+models:
+  cnn_architecture: "resnet50"
+  lstm_hidden_size: 128
+  lstm_layers: 2
+  input_shape: [224, 224]
+  batch_size: 32
+  epochs: 50
+  learning_rate: 0.001
+
+ollama:
+  model: "llama3-vision"
+  host: "http://localhost:11434"
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  models: "models/"
+  logs: "logs/trading.log"
+  reports: "reports/"
+
+analysis:
+  min_accuracy_threshold: 0.75
+  indicators:
+    - "MA50"
+    - "MA100"
+    - "MA200"
+    - "MACD"
+    - "RSI"
+    - "Stochastic"
