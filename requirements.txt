@@ -16,3 +16,10 @@ fpdf
 pytest
 pytest-cov
 logging
+streamlit
+watchdog
+yfinance
+pandas-ta
+python-telegram-bot
+plotly
+google-generativeai

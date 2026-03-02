@@ -17,8 +17,12 @@ models:
   learning_rate: 0.001
 
 ollama:
-  model: "llama3-vision"
+  model: "llava:latest"
   host: "http://localhost:11434"
+
+gemini:
+  api_key: "AIzaSyAtnGdgdSlsfi5sQLDkjTAY1EAObMRNi1A"
+  model: "gemini-1.5-flash"
 
 paths:
   raw_data: "data/raw"

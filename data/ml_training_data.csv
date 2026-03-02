@@ -1,0 +1,7 @@
+timestamp,symbol,company,action,confidence,rsi,macd,user_feedback,is_correct,image_path,processed_data_path
+2026-03-02 21:10:13,Unknown,Unknown,Hold,0.6,33.98777791742113,-162.0788528827934,,,,
+2026-03-02 21:12:45,Unknown,Unknown,Hold,0.6,33.98777791742113,-162.0788528827934,,1.0,,
+2026-03-02 21:14:13,Unknown,Unknown,Hold,0.6,33.98777791742113,-162.0788528827934,,,,
+2026-03-02 21:21:27,ARII,Atlas Resources Tbk.,Hold,0.6,33.98777791743978,-162.07885288279704,,,data/ml_images\20260302_212127_ARII.png,data/processed\20260302_212127_ARII_data.csv
+2026-03-02 21:33:46,ATLA,Atlas Resources Tbk,Sell,0.8,33.98777791743978,-162.07885288279704,,,data/ml_images\20260302_213346_ATLA.png,data/processed\20260302_213346_ATLA_data.csv
+2026-03-02 21:38:41,ARII,Atlas Resources Tbk,Sell,0.8,33.98777791743978,-162.07885288279704,,,data/ml_images\20260302_213841_ARII.png,data/processed\20260302_213841_ARII_data.csv
