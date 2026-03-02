@@ -57,7 +57,7 @@ Sistem analisis chart trading tingkat lanjut yang menggabungkan kekuatan **Compu
 
 ## 🚀 Cara Penggunaan
 
-Jalankan aplikasi melalui terminal:
+Jalankan aplikasi melalui terminal: 
 ```bash
 streamlit run app.py
 .venv\Scripts\streamlit.exe run app.py
